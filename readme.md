@@ -24,3 +24,8 @@ Planned Technologies:
 - Express
 - MongoDB
 - SpringBoot
+
+Development Setup:
+- Install Node.js
+- Install MongoDB
+- Install SpringBoot
